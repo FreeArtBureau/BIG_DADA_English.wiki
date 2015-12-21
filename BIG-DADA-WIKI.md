@@ -3,8 +3,8 @@ A series of Processing sketches that introduce some common approaches to working
 CONTENTS
 ========
 
-- A_FLUX_RSS
-  Working with data from RSS web links.
+- [A_FLUX_RSS
+  Working with data from RSS web links.](https://github.com/FreeArtBureau/BIG_DADA_English-/wiki/A_FLUX_RSS)
 - B_TEXT ANALYSIS
   Various methods for parsing texts.
 - C_MAPS
