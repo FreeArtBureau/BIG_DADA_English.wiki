@@ -2,15 +2,16 @@ A series of Processing sketches that introduce some common approaches to working
 
 ##Contents
 
-- [A_FLUX_RSS
+- [A_FLUX_RSS.
   Working with data from RSS web links.](https://github.com/FreeArtBureau/BIG_DADA_English-/wiki/A_FLUX_RSS)
-- B_TEXT ANALYSIS
+- B_TEXT ANALYSIS.
   Various methods for parsing texts.
-- C_MAPS
+- C_MAPS.
   Working with the Unfolding library to map data.
-- D_FILES
+- D_FILES.
   Parsing data stored in files.
-- E_SUNDRIES & MISC
+- E_APPLICATION PROGRAMMING INTERFACES (APIs)
+- F_SUNDRIES & MISC.
  
 
 ![screen shot 2015-09-08 at 10 58 02 am](https://cloud.githubusercontent.com/assets/1027891/9792475/8e7d949a-57e0-11e5-85e3-be6f20d1b77f.png)
