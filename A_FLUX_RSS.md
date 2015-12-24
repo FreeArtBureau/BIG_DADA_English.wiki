@@ -25,6 +25,16 @@ In the example, [B_RSS_Reader_Wikipedia](https://github.com/FreeArtBureau/BIG_DA
 
 We are going to develop a few sketches which look specifically at Delicious feeds. The method is a little more complicated but this will give us more flexibility later in how we store and have access to all the data available for a feed. In the following examples, we use a custom class called 'DeliciousTag' which will be used to store all the information we want in one simple object. This is practical, because once we have parsed the various data and stored it in the object, we can access it from just one call to the object as opposed to having two, three, four or more separate variables. 
 
+###D_RSS_Delicious_01
+
+In this sketch notice the class DeliciousTag which has 3 fields : tag, url, and count. These will be used for storing our data. The method for accessing our data and storing it in these three fields is the following: First, we create an array of 'tags'. In setup(), we grab our data and store it in a XML array object. From here, we iterate the XML array and grab the three XML objects for each child in the file structure. Notice the use of .getChild(String) to access the necessary data. From here we declare three new variables and assign our data by using the .getContent() method for each XML object. Finally, we initialise our tags array and add all three variables. As we are in a loop, we will fill our array with all our necessary data. 
+
+###D_RSS_Delicious_02 & 03
+
+These sketches which were written by [David Bouchard](http://www.deadpixel.ca) are show how this first sketch can be developed to make a simple visualisation of the tag data. One major development in these sketches, is the addition of the DeliciousAPI class which now manages both connecting to the RSS feed and grabbing the necessary data. Notice that our little DeliciousTag class is used as a return method in this new class, demonstrating a powerful way of how classes work together in Java. 
+
+  
+
  
 
  
