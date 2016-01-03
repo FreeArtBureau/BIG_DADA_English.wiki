@@ -13,7 +13,7 @@ These sketches in no way attempt to reveal anything about data. They demonstrate
   Working with the Unfolding library to map data.
 - D_FILES.
   Parsing data stored in files.
-- E_APPLICATION PROGRAMMING INTERFACES (APIs)
+- [E_APPLICATION PROGRAMMING INTERFACES (APIs)](https://github.com/FreeArtBureau/BIG_DADA_English/wiki/E_API)
 - F_SUNDRIES & MISC.
  
 
