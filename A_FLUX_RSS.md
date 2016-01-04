@@ -2,7 +2,7 @@
 
 RSS (Rich Site Summary) is a web data format that contains textual summarised information, often called a feed or web feed. This format is used predominantly for publishing news headlines or latest blog articles and is a common means for sending and getting updates in real time from a web site as content is modified or added. The standard file format for RSS feeds is XML, (Extensible Markup Language) which basically means that data is stored in a series of customised element tags. Syntax is similar to HTML, using markup '<>' to structure the information. 
 
-In the first sketch, [A_RSS_Reader_01](https://github.com/FreeArtBureau/BIG_DADA_English/blob/master/A_FLUX_RSS/A_RSS_Reader_01/A_RSS_Reader_01.pde), we use Processing's XML class to load a web address (an RSS feed) and then parse the retrieved data using the it's various methods. Here's a snippet example of XML from this first sketch. We are looking to retrieve a list of all news headlines. 
+###[A_RSS_Reader_01](https://github.com/FreeArtBureau/BIG_DADA_English/blob/master/A_FLUX_RSS/A_RSS_Reader_01/A_RSS_Reader_01.pde) In the first sketch, we use Processing's XML class to load a web address (an RSS feed) and then parse the retrieved data using it's various methods. Here's a snippet example of XML from this first sketch. We are looking to retrieve a list of all news headlines. 
 
 ```xml
 <channel>
@@ -22,10 +22,10 @@ XML is a tree data structure made up of a collection of nodes. That is to say, t
 In Processing we use the .getChildren() method to grab all content found within a node and then the .getContent() method for retrieving the specific content.
 
 
-[B_RSS_Reader_Wikipedia](https://github.com/FreeArtBureau/BIG_DADA_English/blob/master/A_FLUX_RSS/A_RSS_Reader_01/B_RSS_Reader_Wikipedia.pde)
+###[B_RSS_Reader_Wikipedia](https://github.com/FreeArtBureau/BIG_DADA_English/blob/master/A_FLUX_RSS/A_RSS_Reader_01/B_RSS_Reader_Wikipedia.pde)
 Retrieves information from Wikipedia, getting data for the latest modifications to articles or for specific articles. 
 
-[C_RSS_Reader_Delicious](https://github.com/FreeArtBureau/BIG_DADA_English/tree/master/A_FLUX_RSS/C_RSS_Reader_Delicious/C_RSS_Reader_Delicious.pde) 
+###[C_RSS_Reader_Delicious](https://github.com/FreeArtBureau/BIG_DADA_English/tree/master/A_FLUX_RSS/C_RSS_Reader_Delicious/C_RSS_Reader_Delicious.pde) 
 Delicious is a bookmark management service with a neat API for grabbing data on user's bookmarks and associated tags. All sketches that follow with regards to Delicious develop a specific class for storing and accessing tag data. 
 
 The last four sketches for this chapter on RSS feeds demonstrate Yahoo weather data and grabbing images from XML.  
