@@ -6,5 +6,5 @@ A series of small programs that use a variety of APIs for scraping and processin
 How to connect to a web url address and grab content.
 
 ### b_Wordnik
-The Wordnik API lets you request definitions, example sentences, spelling suggestions, related words like synonyms and antonyms, phrases containing a given word, word autocompletion, random words, words of the day, and much more.
+The [Wordnik API](http://developer.wordnik.com/) lets you request definitions, example sentences, spelling suggestions, related words like synonyms and antonyms, phrases containing a given word, word autocompletion, random words, words of the day, and much more.
 These sketches demonstrate some examples.
