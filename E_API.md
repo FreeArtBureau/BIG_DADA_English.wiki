@@ -19,5 +19,6 @@ Grabs & displays article titles for a search term.
 - Guardian_02
 Grabs & displays article titles as well as getting full text for each article.
 This could be useful if you wanted to do some text analysis on a range of articles on a particular subject.
+
 - Guardian_03
 Grabs image media & displays it.
