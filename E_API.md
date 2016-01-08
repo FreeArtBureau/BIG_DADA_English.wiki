@@ -11,3 +11,13 @@ These sketches demonstrate some examples.
 
 ### c_Guardian
 The Guardian newspaper has an [open platform service](http://open-platform.theguardian.com/) which gives access to all their online content. In these examples, we use a keyword as a search term for finding articles. Content is categorised by tags and sections and there exists a variety of ways to filter this content or gain access to more specific things such as image media. The documentation is clear and they have an active support group too.
+- Guardian_00
+Shows how to connect to API (you will need to sign up and ask for an API key).
+
+- Guardian_01
+Grabs & displays article titles for a search term.
+- Guardian_02
+Grabs & displays article titles as well as getting full text for each article.
+This could be useful if you wanted to do some text analysis on a range of articles on a particular subject.
+- Guardian_03
+Grabs image media & displays it.
