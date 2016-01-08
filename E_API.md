@@ -8,3 +8,6 @@ How to connect to a web url address and grab content.
 ### b_Wordnik
 The [Wordnik API](http://developer.wordnik.com/) lets you request definitions, example sentences, spelling suggestions, related words like synonyms and antonyms, phrases containing a given word, word autocompletion, random words, words of the day, and much more.
 These sketches demonstrate some examples.
+
+### c_Guardian
+The Guardian newspaper has an [open platform service](http://open-platform.theguardian.com/) which gives access to all their online content. In these examples, we use a keyword as a search term for finding articles. Content is categorised by tags and sections and there exists a variety of ways to filter this content or gain access to more specific things such as image media. The documentation is clear and they have an active support group too.
