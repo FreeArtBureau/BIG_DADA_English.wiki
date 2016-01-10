@@ -26,4 +26,4 @@ Grabs image media & displays it.
 
 ### d_NaturalLanguageProcessing
 
-[AlchemyAPI](http://www.alchemyapi.com/) offers a suite of text and image analysis functions that can add understanding and semantic data to your content. These functions are accessed via a REST API, and the data is returned as an easy-to-parse structure that can be integrated into your application. 
+[AlchemyAPI](http://www.alchemyapi.com/) uses natural language processing technology and machine learning algorithms to extract semantic meta-data from content, such as information on people, places, companies, topics, facts, relationships, authors, and languages.
