@@ -23,3 +23,7 @@ Note that this sketch also uses [Jsoup](http://jsoup.org/) to parse and clean up
 
 - [Guardian_03](https://github.com/FreeArtBureau/BIG_DADA_English/blob/master/E_API/C_GUARDIAN/Guardian_03/Guardian_03.pde)
 Grabs image media & displays it.
+
+### d_NaturalLanguageProcessing
+
+[AlchemyAPI](http://www.alchemyapi.com/) offers a suite of text and image analysis functions that can add understanding and semantic data to your content. These functions are accessed via a REST API, and the data is returned as an easy-to-parse structure that can be integrated into your application. 
