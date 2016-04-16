@@ -20,3 +20,7 @@ These sketches in no way attempt to reveal anything about data. They demonstrate
  
 
 ![screen shot 2015-09-08 at 10 58 02 am](https://cloud.githubusercontent.com/assets/1027891/9792475/8e7d949a-57e0-11e5-85e3-be6f20d1b77f.png)
+
+##Resources
+
+- [Great site about data visualisation with tutorials and lots of examples including code](http://flowingdata.com/)
