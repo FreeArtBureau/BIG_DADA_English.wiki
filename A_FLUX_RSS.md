@@ -2,6 +2,7 @@
 
 RSS (Rich Site Summary) is a web data format that contains textual summarised information, often called a feed or web feed. This format is used predominantly for publishing news headlines or latest blog articles and is a common means for sending and getting updates in real time from a web site as content is modified or added. The standard file format for RSS feeds is XML, (Extensible Markup Language) which basically means that data is stored in a series of customised element tags. Syntax is similar to HTML, using markup '<>' to structure the information. 
 
+*NB 2017 > RSS is being used less and less. Many companies now provide APIs for grabbing data. I'll eventually port some of these sketches to APIs. I've started with Yahoo Weather. I'll keep the sketches as documentation and write a list with links to all new sketches below. 
 
 ###[A_RSS_Reader_01](https://github.com/FreeArtBureau/BIG_DADA_English/blob/master/A_FLUX_RSS/A_RSS_Reader_01/A_RSS_Reader_01.pde) 
 In the first sketch, we use Processing's XML class to load a web address (an RSS feed) and then parse the retrieved data using it's various methods. Here's a snippet example of XML from this first sketch. We are looking to retrieve a list of all news headlines. 
@@ -36,6 +37,9 @@ It appears that Delicious no longer exists. So, the sketches no longer work for 
 The last four sketches for this chapter on RSS feeds demonstrate Yahoo weather data and grabbing images from XML.  
   
 
+#NOTE 2017 : New Sketches
+
+[openWeather API - replaces YahooWeather sketches](https://github.com/FreeArtBureau/BIG_DADA_English/tree/master/E_API/F_WEATHER/)
  
 
  
