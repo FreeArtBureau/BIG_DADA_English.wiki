@@ -28,3 +28,10 @@ Grabs image media & displays it.
 ### d_NaturalLanguageProcessing
 
 [AlchemyAPI](http://www.alchemyapi.com/) uses natural language processing technology and machine learning algorithms to extract semantic meta-data from content, such as information on people, places, companies, topics, facts, relationships, authors, and languages.
+
+### e_Twitter
+[Twitter4j.org](http://twitter4j.org/en/index.html) is a great Java library for making Twitter queries and grabbing a whole load of interesting data. It is not strictly an API but I put it here for now. 
+
+
+### f_Weather
+[OpenWeatherMap](http://openweathermap.org) is a simple API for getting weather data.
