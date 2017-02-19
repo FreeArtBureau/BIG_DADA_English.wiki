@@ -30,6 +30,9 @@ Retrieves information from Wikipedia, getting data for the latest modifications 
 ###[C_RSS_Reader_Delicious](https://github.com/FreeArtBureau/BIG_DADA_English/tree/master/A_FLUX_RSS/C_RSS_Reader_Delicious/C_RSS_Reader_Delicious.pde) 
 Delicious is a bookmark management service with a neat API for grabbing data on user's bookmarks and associated tags. All sketches that follow with regards to Delicious develop a specific class for storing and accessing tag data. 
 
+*NOTE 2017
+It appears that Delicious no longer exists. So, the sketches no longer work for delicious unfortunately.
+
 The last four sketches for this chapter on RSS feeds demonstrate Yahoo weather data and grabbing images from XML.  
   
 
