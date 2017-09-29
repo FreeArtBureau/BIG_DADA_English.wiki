@@ -4,7 +4,7 @@ RSS (Rich Site Summary) is a web data format that contains textual summarised in
 
 *NB 2017 > RSS is being used less and less. Many companies now provide APIs for grabbing data. I'll eventually port some of these sketches to APIs. I've started with Yahoo Weather. I'll keep the sketches as documentation and write a list with links to all new sketches below. 
 
-###[A_RSS_Reader_01](https://github.com/FreeArtBureau/BIG_DADA_English/blob/master/A_FLUX_RSS/A_RSS_Reader_01/A_RSS_Reader_01.pde) 
+### [A_RSS_Reader_01](https://github.com/FreeArtBureau/BIG_DADA_English/blob/master/A_FLUX_RSS/A_RSS_Reader_01/A_RSS_Reader_01.pde) 
 In the first sketch, we use Processing's XML class to load a web address (an RSS feed) and then parse the retrieved data using it's various methods. Here's a snippet example of XML from this first sketch. We are looking to retrieve a list of all news headlines. 
 
 ```xml
@@ -23,23 +23,4 @@ In the first sketch, we use Processing's XML class to load a web address (an RSS
 XML is a tree data structure made up of a collection of nodes. That is to say, there is a hierarchical structure with tags denoting a root level, called the parent node followed by subtrees of children. Content is therefore contained in a nested structure of parent and children tags. 
 
 In Processing we use the .getChildren() method to grab all content found within a node and then the .getContent() method for retrieving the specific content.
-
-
-###[B_RSS_Reader_Wikipedia](https://github.com/FreeArtBureau/BIG_DADA_English/blob/master/A_FLUX_RSS/B_RSS_Reader_Wikipedia/B_RSS_Reader_Wikipedia.pde)
-Retrieves information from Wikipedia, getting data for the latest modifications to articles or for specific articles. 
-
-###[C_RSS_Reader_Delicious](https://github.com/FreeArtBureau/BIG_DADA_English/tree/master/A_FLUX_RSS/C_RSS_Reader_Delicious/C_RSS_Reader_Delicious.pde) 
-Delicious is a bookmark management service with a neat API for grabbing data on user's bookmarks and associated tags. All sketches that follow with regards to Delicious develop a specific class for storing and accessing tag data. 
-
-*NOTE 2017
-It appears that Delicious no longer exists. So, the sketches no longer work for delicious unfortunately.
-
-The last four sketches for this chapter on RSS feeds demonstrate Yahoo weather data and grabbing images from XML.  
-  
-
-#NOTE 2017 : New Sketches
-
-[openWeather API - replaces YahooWeather sketches](https://github.com/FreeArtBureau/BIG_DADA_English/tree/master/E_API/F_WEATHER/)
- 
-
  
